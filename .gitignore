@@ -1,4 +1,8 @@
-# 引擎内部文件（只读，非项目代码）
+# 构建产物
+.build/
+dist/
+
+# 引擎内部资源（只读，不属于项目代码）
 engine-docs/
 examples/
 templates/
@@ -7,16 +11,15 @@ schemas/
 prompts/
 lua-tools/
 .emmylua/
+
+# AI/编辑器配置
 .claude/
+.agent/
+.cli/
 
-# 构建产物与临时文件
-dist/
-.build/
-.tmp/
+# 项目运行时配置
 .project/
-logs/
 
-# 系统文件
-.DS_Store
-Thumbs.db
-*.log
+# 临时文件与日志
+.tmp/
+logs/
